@@ -36,6 +36,7 @@ Switch to drawing mode from design mode
 ![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
 
 ## OUTPUT
+<img width="1513" height="1062" alt="{0BBE23E3-11E9-4083-8C86-DECAA86C78B7}" src="https://github.com/user-attachments/assets/0e9989f9-f08a-4c10-91a8-ff49fe2a4b16" />
 
 
 ## RESULT:
